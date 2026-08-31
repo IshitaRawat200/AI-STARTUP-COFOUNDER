@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+langgraph
+langchain
+langchain-openai
+langchain-anthropic
+openai
+anthropic
+pydantic
+python-dotenv
+langgraph-checkpoint-sqlite
+langchain-ollama
+pandas
+datasets
+mcp
+passlib[bcrypt]
+python-jose[cryptography]

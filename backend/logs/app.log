@@ -1,0 +1,549 @@
+2026-08-22 20:16:28,211 | INFO | root | Logging initialized. Log file: /home/abhishek/niit/course 4/ai-startup-co-founder/backend/logs/app.log
+2026-08-22 20:17:05,734 | INFO | app.api.routes.projects | Fetching projects for user_id=1
+2026-08-22 20:17:05,736 | INFO | app.api.routes.projects | Projects fetched: user_id=1 count=7
+2026-08-22 20:17:05,746 | INFO | app.api.routes.projects | Fetching projects for user_id=1
+2026-08-22 20:17:05,748 | INFO | app.api.routes.projects | Projects fetched: user_id=1 count=7
+2026-08-22 20:17:16,297 | INFO | app.api.routes.projects | Fetching projects for user_id=1
+2026-08-22 20:17:16,298 | INFO | app.api.routes.projects | Projects fetched: user_id=1 count=7
+2026-08-22 20:17:16,310 | INFO | app.api.routes.projects | Fetching projects for user_id=1
+2026-08-22 20:17:16,311 | INFO | app.api.routes.projects | Projects fetched: user_id=1 count=7
+2026-08-22 20:21:18,898 | INFO | app.api.routes.projects | Fetching projects for user_id=3
+2026-08-22 20:21:18,899 | INFO | app.api.routes.projects | Projects fetched: user_id=3 count=0
+2026-08-22 20:21:18,908 | INFO | app.api.routes.projects | Fetching projects for user_id=3
+2026-08-22 20:21:18,909 | INFO | app.api.routes.projects | Projects fetched: user_id=3 count=0
+2026-08-22 20:22:27,992 | INFO | app.api.routes.projects | Creating project: name=LocalCart user_id=3
+2026-08-22 20:22:27,999 | INFO | app.api.routes.projects | Project created successfully: project_id=9 user_id=3
+2026-08-22 20:22:28,556 | INFO | app.api.routes.chatbot | Fetching chat history: project_id=9
+2026-08-22 20:22:28,558 | INFO | app.api.routes.projects | Fetching project: project_id=9 user_id=3
+2026-08-22 20:22:28,558 | INFO | app.api.routes.chatbot | Chat history loaded: project_id=9 messages=0
+2026-08-22 20:22:28,560 | INFO | app.api.routes.projects | Project loaded successfully: project_id=9 agents=0 final_report=False
+2026-08-22 20:22:28,568 | INFO | app.api.routes.chatbot | Fetching chat history: project_id=9
+2026-08-22 20:22:28,570 | INFO | app.api.routes.projects | Fetching project: project_id=9 user_id=3
+2026-08-22 20:22:28,570 | INFO | app.api.routes.chatbot | Chat history loaded: project_id=9 messages=0
+2026-08-22 20:22:28,577 | INFO | app.api.routes.projects | Project loaded successfully: project_id=9 agents=0 final_report=False
+2026-08-22 20:23:02,549 | INFO | app.api.routes.evaluation | Starting evaluation: project_id=9 user_id=3
+2026-08-22 20:23:02,550 | INFO | app.api.routes.evaluation | Project loaded for evaluation: project_id=9 name=LocalCart
+2026-08-22 20:23:02,550 | INFO | app.api.routes.evaluation | Starting LangGraph workflow: project_id=9
+2026-08-22 20:23:02,569 | INFO | app.graph.retry | [marketing_agent] Executing (attempt 1/4)
+2026-08-22 20:23:02,571 | INFO | app.graph.retry | [risk_assessment] Executing (attempt 1/3)
+2026-08-22 20:23:02,571 | INFO | app.graph.nodes | [marketing_agent] Starting marketing analysis
+2026-08-22 20:23:02,572 | INFO | app.graph.retry | [technical_agent] Executing (attempt 1/4)
+2026-08-22 20:23:02,572 | INFO | app.graph.nodes | [risk_assessment] Starting risk assessment
+2026-08-22 20:23:02,574 | INFO | app.graph.nodes | [technical_agent] Starting technical analysis
+2026-08-22 20:23:05,477 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 20:23:05,498 | INFO | app.graph.nodes | [marketing_agent] Marketing analysis completed
+2026-08-22 20:23:05,498 | INFO | app.graph.retry | [marketing_agent] ✓ Execution succeeded on attempt 1
+2026-08-22 20:23:06,390 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 20:23:06,393 | INFO | app.graph.nodes | [risk_assessment] Risk assessment completed: refinement_required=True refinement_count=1
+2026-08-22 20:23:06,393 | INFO | app.graph.retry | [risk_assessment] ✓ Execution succeeded on attempt 1
+2026-08-22 20:23:07,069 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 20:23:07,071 | INFO | app.graph.nodes | [technical_agent] Technical analysis completed
+2026-08-22 20:23:07,071 | INFO | app.graph.retry | [technical_agent] ✓ Execution succeeded on attempt 1
+2026-08-22 20:23:07,074 | INFO | app.graph.retry | [chief_of_staff] Executing (attempt 1/3)
+2026-08-22 20:23:07,074 | INFO | app.graph.nodes | [chief_of_staff] Starting synthesis
+2026-08-22 20:23:10,693 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 20:23:10,695 | INFO | app.graph.nodes | [chief_of_staff] Synthesis completed
+2026-08-22 20:23:10,695 | INFO | app.graph.retry | [chief_of_staff] ✓ Execution succeeded on attempt 1
+2026-08-22 20:23:10,699 | INFO | app.graph.retry | [reflection] Executing (attempt 1/3)
+2026-08-22 20:23:10,700 | INFO | app.graph.nodes | [reflection] Starting self-reflection
+2026-08-22 20:23:12,016 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 20:23:12,020 | INFO | app.graph.nodes | [reflection] Reflection completed: score=0.86 count=1
+2026-08-22 20:23:12,020 | INFO | app.graph.retry | [reflection] ✓ Execution succeeded on attempt 1
+2026-08-22 20:23:12,027 | INFO | app.graph.retry | [final_report] Executing (attempt 1/2)
+2026-08-22 20:23:12,028 | INFO | app.graph.nodes | [final_report] Generating final report
+2026-08-22 20:23:12,029 | INFO | app.graph.nodes | [final_report] Final report generated
+2026-08-22 20:23:12,029 | INFO | app.graph.retry | [final_report] ✓ Execution succeeded on attempt 1
+2026-08-22 20:23:12,044 | INFO | app.api.routes.evaluation | LangGraph workflow completed: project_id=9
+2026-08-22 20:23:12,044 | INFO | app.api.routes.evaluation | Agent outputs extracted: project_id=9
+2026-08-22 20:23:12,045 | INFO | app.api.routes.evaluation | Evaluation quality score: project_id=9 score=1.0
+2026-08-22 20:23:12,045 | INFO | app.api.routes.evaluation | Technical output generated: project_id=9 result=True
+2026-08-22 20:23:12,046 | INFO | app.api.routes.evaluation | Marketing output generated: project_id=9 result=True
+2026-08-22 20:23:12,046 | INFO | app.api.routes.evaluation | Chief of Staff output generated: project_id=9 result=True
+2026-08-22 20:23:12,046 | INFO | app.api.routes.evaluation | Final report generated: project_id=9 result=True
+2026-08-22 20:23:12,046 | INFO | app.api.routes.evaluation | Updating RAG documents: project_id=9
+2026-08-22 20:23:13,018 | INFO | app.api.routes.evaluation | RAG documents updated: project_id=9
+2026-08-22 20:23:13,026 | INFO | app.api.routes.evaluation | Technical agent result saved: project_id=9
+2026-08-22 20:23:13,033 | INFO | app.api.routes.evaluation | Marketing agent result saved: project_id=9
+2026-08-22 20:23:13,039 | INFO | app.api.routes.evaluation | Chief of Staff result saved: project_id=9
+2026-08-22 20:23:13,045 | INFO | app.api.routes.evaluation | Final report saved: project_id=9
+2026-08-22 20:23:13,045 | INFO | app.api.routes.evaluation | Evaluation completed successfully: project_id=9 score=1.0
+2026-08-22 20:23:13,055 | INFO | app.api.routes.projects | Fetching project: project_id=9 user_id=3
+2026-08-22 20:23:13,057 | INFO | app.api.routes.projects | Project loaded successfully: project_id=9 agents=3 final_report=True
+2026-08-22 20:24:41,435 | INFO | app.api.routes.chatbot | Chat started: project_id=9
+2026-08-22 20:24:41,875 | INFO | app.api.routes.chatbot | Chat context retrieved: project_id=9
+2026-08-22 20:24:41,886 | INFO | app.api.routes.chatbot | User chat message saved: project_id=9
+2026-08-22 20:24:59,993 | INFO | app.api.routes.chatbot | Chat response generated: project_id=9
+2026-08-22 20:25:00,002 | INFO | app.api.routes.chatbot | Assistant response saved: project_id=9
+2026-08-22 21:16:06,294 | INFO | root | Logging initialized. Log file: /home/abhishek/niit/course 4/ai-startup-co-founder/backend/logs/app.log
+2026-08-22 21:16:42,139 | INFO | root | Logging initialized. Log file: /home/abhishek/niit/course 4/ai-startup-co-founder/backend/logs/app.log
+2026-08-22 21:17:15,759 | INFO | root | Logging initialized. Log file: /home/abhishek/niit/course 4/ai-startup-co-founder/backend/logs/app.log
+2026-08-22 21:17:41,041 | INFO | root | Logging initialized. Log file: /home/abhishek/niit/course 4/ai-startup-co-founder/backend/logs/app.log
+2026-08-22 21:20:31,384 | INFO | root | Logging initialized. Log file: /home/abhishek/niit/course 4/ai-startup-co-founder/backend/logs/app.log
+2026-08-22 21:30:27,495 | INFO | root | Logging initialized. Log file: /home/abhishek/niit/course 4/ai-startup-co-founder/backend/logs/app.log
+2026-08-22 21:32:54,333 | INFO | root | Logging initialized. Log file: /home/abhishek/niit/course 4/ai-startup-co-founder/backend/logs/app.log
+2026-08-22 21:36:35,824 | INFO | root | Logging initialized. Log file: /home/abhishek/niit/course 4/ai-startup-co-founder/backend/logs/app.log
+2026-08-22 21:36:42,822 | INFO | root | Logging initialized. Log file: /home/abhishek/niit/course 4/ai-startup-co-founder/backend/logs/app.log
+2026-08-22 21:36:59,002 | INFO | root | Logging initialized. Log file: /home/abhishek/niit/course 4/ai-startup-co-founder/backend/logs/app.log
+2026-08-22 21:37:00,961 | INFO | app.api.routes.chatbot | Fetching chat history: project_id=9
+2026-08-22 21:37:00,964 | INFO | app.api.routes.chatbot | Chat history loaded: project_id=9 messages=2
+2026-08-22 21:37:00,973 | INFO | app.api.routes.chatbot | Fetching chat history: project_id=9
+2026-08-22 21:37:00,974 | INFO | app.api.routes.chatbot | Chat history loaded: project_id=9 messages=2
+2026-08-22 21:37:07,395 | INFO | app.api.routes.projects | Fetching projects for user_id=1
+2026-08-22 21:37:07,395 | INFO | app.api.routes.projects | Projects fetched: user_id=1 count=7
+2026-08-22 21:37:07,398 | INFO | app.api.routes.projects | Fetching projects for user_id=1
+2026-08-22 21:37:07,399 | INFO | app.api.routes.projects | Projects fetched: user_id=1 count=7
+2026-08-22 21:37:09,864 | INFO | app.api.routes.chatbot | Fetching chat history: project_id=8
+2026-08-22 21:37:09,865 | INFO | app.api.routes.chatbot | Chat history loaded: project_id=8 messages=0
+2026-08-22 21:37:09,866 | INFO | app.api.routes.projects | Fetching project: project_id=8 user_id=1
+2026-08-22 21:37:09,868 | INFO | app.api.routes.projects | Project loaded successfully: project_id=8 agents=3 final_report=True
+2026-08-22 21:37:09,873 | INFO | app.api.routes.chatbot | Fetching chat history: project_id=8
+2026-08-22 21:37:09,874 | INFO | app.api.routes.projects | Fetching project: project_id=8 user_id=1
+2026-08-22 21:37:09,875 | INFO | app.api.routes.chatbot | Chat history loaded: project_id=8 messages=0
+2026-08-22 21:37:09,877 | INFO | app.api.routes.projects | Project loaded successfully: project_id=8 agents=3 final_report=True
+2026-08-22 21:37:27,498 | INFO | app.api.routes.chatbot | Chat started: project_id=8
+2026-08-22 21:37:27,865 | INFO | app.api.routes.chatbot | Chat context retrieved: project_id=8
+2026-08-22 21:37:27,871 | INFO | app.api.routes.chatbot | User chat message saved: project_id=8
+2026-08-22 21:37:38,821 | INFO | app.api.routes.chatbot | Chat response generated: project_id=8
+2026-08-22 21:37:38,831 | INFO | app.api.routes.chatbot | Assistant response saved: project_id=8
+2026-08-22 21:38:25,268 | INFO | app.api.routes.chatbot | Fetching chat history: project_id=8
+2026-08-22 21:38:25,269 | INFO | app.api.routes.projects | Fetching project: project_id=8 user_id=1
+2026-08-22 21:38:25,270 | INFO | app.api.routes.chatbot | Chat history loaded: project_id=8 messages=2
+2026-08-22 21:38:25,273 | INFO | app.api.routes.projects | Project loaded successfully: project_id=8 agents=3 final_report=True
+2026-08-22 21:38:25,275 | INFO | app.api.routes.chatbot | Fetching chat history: project_id=8
+2026-08-22 21:38:25,276 | INFO | app.api.routes.chatbot | Chat history loaded: project_id=8 messages=2
+2026-08-22 21:38:25,280 | INFO | app.api.routes.projects | Fetching project: project_id=8 user_id=1
+2026-08-22 21:38:25,282 | INFO | app.api.routes.projects | Project loaded successfully: project_id=8 agents=3 final_report=True
+2026-08-22 21:44:37,400 | INFO | root | Logging initialized. Log file: /home/abhishek/niit/course 4/ai-startup-co-founder/backend/logs/app.log
+2026-08-22 21:44:52,939 | INFO | app.api.routes.projects | Creating project: name=Research hub user_id=1
+2026-08-22 21:44:52,945 | INFO | app.api.routes.projects | Project created successfully: project_id=10 user_id=1
+2026-08-22 21:44:53,493 | INFO | app.api.routes.chatbot | Fetching chat history: project_id=10
+2026-08-22 21:44:53,494 | INFO | app.api.routes.chatbot | Chat history loaded: project_id=10 messages=0
+2026-08-22 21:44:53,495 | INFO | app.api.routes.projects | Fetching project: project_id=10 user_id=1
+2026-08-22 21:44:53,497 | INFO | app.api.routes.projects | Project loaded successfully: project_id=10 agents=0 final_report=False
+2026-08-22 21:44:53,499 | INFO | app.api.routes.chatbot | Fetching chat history: project_id=10
+2026-08-22 21:44:53,500 | INFO | app.api.routes.chatbot | Chat history loaded: project_id=10 messages=0
+2026-08-22 21:44:53,504 | INFO | app.api.routes.projects | Fetching project: project_id=10 user_id=1
+2026-08-22 21:44:53,506 | INFO | app.api.routes.projects | Project loaded successfully: project_id=10 agents=0 final_report=False
+2026-08-22 21:44:59,183 | INFO | app.api.routes.evaluation | Starting evaluation: project_id=10 user_id=1
+2026-08-22 21:44:59,184 | INFO | app.api.routes.evaluation | Project loaded for evaluation: project_id=10 name=Research hub
+2026-08-22 21:44:59,185 | INFO | app.api.routes.evaluation | Starting LangGraph workflow: project_id=10
+2026-08-22 21:44:59,197 | INFO | app.graph.retry | [marketing_agent] Executing (attempt 1/4)
+2026-08-22 21:44:59,197 | INFO | app.graph.retry | [risk_assessment] Executing (attempt 1/3)
+2026-08-22 21:44:59,197 | INFO | app.graph.nodes | [marketing_agent] Starting marketing analysis
+2026-08-22 21:44:59,198 | INFO | app.graph.retry | [technical_agent] Executing (attempt 1/4)
+2026-08-22 21:44:59,198 | INFO | app.graph.nodes | [risk_assessment] Starting risk assessment
+2026-08-22 21:44:59,199 | INFO | app.graph.nodes | [technical_agent] Starting technical analysis
+2026-08-22 21:45:01,539 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 21:45:01,554 | INFO | app.graph.nodes | [risk_assessment] Risk assessment completed: refinement_required=True refinement_count=1
+2026-08-22 21:45:01,554 | INFO | app.graph.retry | [risk_assessment] ✓ Execution succeeded on attempt 1
+2026-08-22 21:45:02,646 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 21:45:02,648 | INFO | app.graph.nodes | [marketing_agent] Marketing analysis completed
+2026-08-22 21:45:02,648 | INFO | app.graph.retry | [marketing_agent] ✓ Execution succeeded on attempt 1
+2026-08-22 21:45:04,073 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 21:45:04,075 | INFO | app.graph.nodes | [technical_agent] Technical analysis completed
+2026-08-22 21:45:04,075 | INFO | app.graph.retry | [technical_agent] ✓ Execution succeeded on attempt 1
+2026-08-22 21:45:04,078 | INFO | app.graph.retry | [chief_of_staff] Executing (attempt 1/3)
+2026-08-22 21:45:04,078 | INFO | app.graph.nodes | [chief_of_staff] Starting synthesis
+2026-08-22 21:45:07,103 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 21:45:07,116 | INFO | app.graph.nodes | [chief_of_staff] Synthesis completed
+2026-08-22 21:45:07,116 | INFO | app.graph.retry | [chief_of_staff] ✓ Execution succeeded on attempt 1
+2026-08-22 21:45:07,119 | INFO | app.graph.retry | [reflection] Executing (attempt 1/3)
+2026-08-22 21:45:07,119 | INFO | app.graph.nodes | [reflection] Starting self-reflection
+2026-08-22 21:45:08,839 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 21:45:08,842 | INFO | app.graph.nodes | [reflection] Reflection completed: score=0.78 count=1
+2026-08-22 21:45:08,842 | INFO | app.graph.retry | [reflection] ✓ Execution succeeded on attempt 1
+2026-08-22 21:45:08,847 | INFO | app.graph.retry | [chief_of_staff] Executing (attempt 1/3)
+2026-08-22 21:45:08,848 | INFO | app.graph.nodes | [chief_of_staff] Starting synthesis
+2026-08-22 21:45:08,894 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-08-22 21:45:08,895 | INFO | openai._base_client | Retrying request to /chat/completions in 9.000000 seconds
+2026-08-22 21:45:27,482 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 21:45:27,484 | INFO | app.graph.nodes | [chief_of_staff] Synthesis completed
+2026-08-22 21:45:27,484 | INFO | app.graph.retry | [chief_of_staff] ✓ Execution succeeded on attempt 1
+2026-08-22 21:45:27,487 | INFO | app.graph.retry | [reflection] Executing (attempt 1/3)
+2026-08-22 21:45:27,487 | INFO | app.graph.nodes | [reflection] Starting self-reflection
+2026-08-22 21:45:27,882 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-08-22 21:45:27,882 | INFO | openai._base_client | Retrying request to /chat/completions in 10.000000 seconds
+2026-08-22 21:45:39,844 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 21:45:39,846 | INFO | app.graph.nodes | [reflection] Reflection completed: score=0.85 count=1
+2026-08-22 21:45:39,846 | INFO | app.graph.retry | [reflection] ✓ Execution succeeded on attempt 1
+2026-08-22 21:45:39,851 | INFO | app.graph.retry | [final_report] Executing (attempt 1/2)
+2026-08-22 21:45:39,851 | INFO | app.graph.nodes | [final_report] Generating final report
+2026-08-22 21:45:39,852 | INFO | app.graph.nodes | [final_report] Final report generated
+2026-08-22 21:45:39,852 | INFO | app.graph.retry | [final_report] ✓ Execution succeeded on attempt 1
+2026-08-22 21:45:39,866 | INFO | app.api.routes.evaluation | LangGraph workflow completed: project_id=10
+2026-08-22 21:45:39,869 | ERROR | app.api.routes.evaluation | Evaluation failed: project_id=10 user_id=1
+Traceback (most recent call last):
+  File "/home/abhishek/niit/course 4/ai-startup-co-founder/backend/app/api/routes/evaluation.py", line 257, in evaluate_project
+    result["risk_result"]
+    ~~~~~~^^^^^^^^^^^^^^^
+KeyError: 'risk_result'
+2026-08-22 21:46:14,451 | INFO | app.api.routes.chatbot | Chat started: project_id=10
+2026-08-22 21:46:14,799 | INFO | app.api.routes.chatbot | Chat context retrieved: project_id=10
+2026-08-22 21:46:14,804 | INFO | app.api.routes.chatbot | User chat message saved: project_id=10
+2026-08-22 21:46:21,137 | INFO | app.api.routes.chatbot | Chat response generated: project_id=10
+2026-08-22 21:46:21,147 | INFO | app.api.routes.chatbot | Assistant response saved: project_id=10
+2026-08-22 21:49:55,173 | INFO | root | Logging initialized. Log file: /home/abhishek/niit/course 4/ai-startup-co-founder/backend/logs/app.log
+2026-08-22 21:49:59,779 | INFO | app.api.routes.evaluation | Starting evaluation: project_id=10 user_id=1
+2026-08-22 21:49:59,779 | INFO | app.api.routes.evaluation | Project loaded for evaluation: project_id=10 name=Research hub
+2026-08-22 21:49:59,780 | INFO | app.api.routes.evaluation | Starting LangGraph workflow: project_id=10
+2026-08-22 21:49:59,797 | INFO | app.graph.retry | [marketing_agent] Executing (attempt 1/4)
+2026-08-22 21:49:59,797 | INFO | app.graph.retry | [risk_assessment] Executing (attempt 1/3)
+2026-08-22 21:49:59,797 | INFO | app.graph.retry | [technical_agent] Executing (attempt 1/4)
+2026-08-22 21:49:59,797 | INFO | app.graph.nodes | [marketing_agent] Starting marketing analysis
+2026-08-22 21:49:59,797 | INFO | app.graph.nodes | [risk_assessment] Starting risk assessment
+2026-08-22 21:49:59,797 | INFO | app.graph.nodes | [technical_agent] Starting technical analysis
+2026-08-22 21:50:02,344 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 21:50:02,359 | INFO | app.graph.nodes | [marketing_agent] Marketing analysis completed
+2026-08-22 21:50:02,359 | INFO | app.graph.retry | [marketing_agent] ✓ Execution succeeded on attempt 1
+2026-08-22 21:50:02,439 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 21:50:02,441 | INFO | app.graph.nodes | [risk_assessment] Risk assessment completed: refinement_required=False refinement_count=1
+2026-08-22 21:50:02,441 | INFO | app.graph.retry | [risk_assessment] ✓ Execution succeeded on attempt 1
+2026-08-22 21:50:03,186 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 21:50:03,187 | INFO | app.graph.nodes | [technical_agent] Technical analysis completed
+2026-08-22 21:50:03,187 | INFO | app.graph.retry | [technical_agent] ✓ Execution succeeded on attempt 1
+2026-08-22 21:50:03,191 | INFO | app.graph.retry | [chief_of_staff] Executing (attempt 1/3)
+2026-08-22 21:50:03,191 | INFO | app.graph.nodes | [chief_of_staff] Starting synthesis
+2026-08-22 21:50:05,980 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 21:50:05,982 | INFO | app.graph.nodes | [chief_of_staff] Synthesis completed
+2026-08-22 21:50:05,983 | INFO | app.graph.retry | [chief_of_staff] ✓ Execution succeeded on attempt 1
+2026-08-22 21:50:05,986 | INFO | app.graph.retry | [reflection] Executing (attempt 1/3)
+2026-08-22 21:50:05,986 | INFO | app.graph.nodes | [reflection] Starting self-reflection
+2026-08-22 21:50:07,040 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 21:50:07,042 | INFO | app.graph.nodes | [reflection] Reflection completed: score=0.78 count=1
+2026-08-22 21:50:07,042 | INFO | app.graph.retry | [reflection] ✓ Execution succeeded on attempt 1
+2026-08-22 21:50:07,047 | INFO | app.graph.retry | [chief_of_staff] Executing (attempt 1/3)
+2026-08-22 21:50:07,047 | INFO | app.graph.nodes | [chief_of_staff] Starting synthesis
+2026-08-22 21:50:07,098 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-08-22 21:50:07,099 | INFO | openai._base_client | Retrying request to /chat/completions in 17.000000 seconds
+2026-08-22 21:50:27,899 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 21:50:27,901 | INFO | app.graph.nodes | [chief_of_staff] Synthesis completed
+2026-08-22 21:50:27,901 | INFO | app.graph.retry | [chief_of_staff] ✓ Execution succeeded on attempt 1
+2026-08-22 21:50:27,904 | INFO | app.graph.retry | [reflection] Executing (attempt 1/3)
+2026-08-22 21:50:27,905 | INFO | app.graph.nodes | [reflection] Starting self-reflection
+2026-08-22 21:50:27,950 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-08-22 21:50:27,950 | INFO | openai._base_client | Retrying request to /chat/completions in 9.000000 seconds
+2026-08-22 21:50:37,025 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-08-22 21:50:37,025 | INFO | openai._base_client | Retrying request to /chat/completions in 2.000000 seconds
+2026-08-22 21:50:39,062 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-08-22 21:50:39,063 | ERROR | app.graph.retry | [reflection] Error on attempt 1/3: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kmg4yd8memxvdr8yzff7mw77` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5896, Requested 2170. Please try again in 495ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2026-08-22 21:50:39,064 | WARNING | app.graph.retry | [reflection] Retrying in 1.00s (2 retries remaining)
+2026-08-22 21:50:40,064 | INFO | app.graph.retry | [reflection] Executing (attempt 2/3)
+2026-08-22 21:50:40,064 | INFO | app.graph.nodes | [reflection] Starting self-reflection
+2026-08-22 21:50:41,770 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 21:50:41,772 | INFO | app.graph.nodes | [reflection] Reflection completed: score=0.86 count=1
+2026-08-22 21:50:41,772 | INFO | app.graph.retry | [reflection] ✓ Execution succeeded on attempt 2
+2026-08-22 21:50:41,777 | INFO | app.graph.retry | [final_report] Executing (attempt 1/2)
+2026-08-22 21:50:41,777 | INFO | app.graph.nodes | [final_report] Generating final report
+2026-08-22 21:50:41,778 | INFO | app.graph.nodes | [final_report] Final report generated
+2026-08-22 21:50:41,778 | INFO | app.graph.retry | [final_report] ✓ Execution succeeded on attempt 1
+2026-08-22 21:50:41,793 | INFO | app.api.routes.evaluation | LangGraph workflow completed: project_id=10
+2026-08-22 21:50:41,797 | ERROR | app.api.routes.evaluation | Evaluation failed: project_id=10 user_id=1
+Traceback (most recent call last):
+  File "/home/abhishek/niit/course 4/ai-startup-co-founder/backend/app/api/routes/evaluation.py", line 256, in evaluate_project
+    risk_analysis = AgentResult.model_validate(
+        result["risk_assessment_result"]
+    )
+  File "/home/abhishek/niit/course 4/ai-startup-co-founder/backend/.venv/lib/python3.13/site-packages/pydantic/main.py", line 732, in model_validate
+    return cls.__pydantic_validator__.validate_python(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        obj,
+        ^^^^
+    ...<5 lines>...
+        by_name=by_name,
+        ^^^^^^^^^^^^^^^^
+    )
+    ^
+pydantic_core._pydantic_core.ValidationError: 1 validation error for AgentResult
+  Input should be a valid dictionary or instance of AgentResult [type=model_type, input_value='**Venture‑Capital Risk...18\u202fmonths is low.', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/model_type
+2026-08-22 21:51:28,938 | INFO | root | Logging initialized. Log file: /home/abhishek/niit/course 4/ai-startup-co-founder/backend/logs/app.log
+2026-08-22 21:51:57,392 | INFO | root | Logging initialized. Log file: /home/abhishek/niit/course 4/ai-startup-co-founder/backend/logs/app.log
+2026-08-22 21:52:36,533 | INFO | app.api.routes.evaluation | Starting evaluation: project_id=10 user_id=1
+2026-08-22 21:52:36,533 | INFO | app.api.routes.evaluation | Project loaded for evaluation: project_id=10 name=Research hub
+2026-08-22 21:52:36,534 | INFO | app.api.routes.evaluation | Starting LangGraph workflow: project_id=10
+2026-08-22 21:52:36,552 | INFO | app.graph.retry | [marketing_agent] Executing (attempt 1/4)
+2026-08-22 21:52:36,552 | INFO | app.graph.retry | [risk_assessment] Executing (attempt 1/3)
+2026-08-22 21:52:36,553 | INFO | app.graph.retry | [technical_agent] Executing (attempt 1/4)
+2026-08-22 21:52:36,553 | INFO | app.graph.nodes | [marketing_agent] Starting marketing analysis
+2026-08-22 21:52:36,553 | INFO | app.graph.nodes | [risk_assessment] Starting risk assessment
+2026-08-22 21:52:36,553 | INFO | app.graph.nodes | [technical_agent] Starting technical analysis
+2026-08-22 21:52:39,248 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 21:52:39,263 | INFO | app.graph.nodes | [risk_assessment] Risk assessment completed: refinement_required=True refinement_count=2
+2026-08-22 21:52:39,263 | INFO | app.graph.retry | [risk_assessment] ✓ Execution succeeded on attempt 1
+2026-08-22 21:52:39,867 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 21:52:39,868 | INFO | app.graph.nodes | [marketing_agent] Marketing analysis completed
+2026-08-22 21:52:39,868 | INFO | app.graph.retry | [marketing_agent] ✓ Execution succeeded on attempt 1
+2026-08-22 21:52:39,926 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 21:52:39,928 | INFO | app.graph.nodes | [technical_agent] Technical analysis completed
+2026-08-22 21:52:39,929 | INFO | app.graph.retry | [technical_agent] ✓ Execution succeeded on attempt 1
+2026-08-22 21:52:39,933 | INFO | app.graph.retry | [chief_of_staff] Executing (attempt 1/3)
+2026-08-22 21:52:39,933 | INFO | app.graph.nodes | [chief_of_staff] Starting synthesis
+2026-08-22 21:52:44,336 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 21:52:44,339 | INFO | app.graph.nodes | [chief_of_staff] Synthesis completed
+2026-08-22 21:52:44,339 | INFO | app.graph.retry | [chief_of_staff] ✓ Execution succeeded on attempt 1
+2026-08-22 21:52:44,342 | INFO | app.graph.retry | [reflection] Executing (attempt 1/3)
+2026-08-22 21:52:44,343 | INFO | app.graph.nodes | [reflection] Starting self-reflection
+2026-08-22 21:52:46,244 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 21:52:46,247 | INFO | app.graph.nodes | [reflection] Reflection completed: score=0.86 count=1
+2026-08-22 21:52:46,247 | INFO | app.graph.retry | [reflection] ✓ Execution succeeded on attempt 1
+2026-08-22 21:52:46,252 | INFO | app.graph.retry | [final_report] Executing (attempt 1/2)
+2026-08-22 21:52:46,252 | INFO | app.graph.nodes | [final_report] Generating final report
+2026-08-22 21:52:46,252 | INFO | app.graph.nodes | [final_report] Final report generated
+2026-08-22 21:52:46,252 | INFO | app.graph.retry | [final_report] ✓ Execution succeeded on attempt 1
+2026-08-22 21:52:46,269 | INFO | app.api.routes.evaluation | LangGraph workflow completed: project_id=10
+2026-08-22 21:52:46,269 | INFO | app.api.routes.evaluation | Agent outputs extracted: project_id=10
+2026-08-22 21:52:46,269 | INFO | app.api.routes.evaluation | Evaluation quality score: project_id=10 score=1.0
+2026-08-22 21:52:46,269 | INFO | app.api.routes.evaluation | Technical output generated: project_id=10 result=True
+2026-08-22 21:52:46,270 | INFO | app.api.routes.evaluation | Marketing output generated: project_id=10 result=True
+2026-08-22 21:52:46,270 | INFO | app.api.routes.evaluation | Chief of Staff output generated: project_id=10 result=True
+2026-08-22 21:52:46,270 | INFO | app.api.routes.evaluation | Final report generated: project_id=10 result=True
+2026-08-22 21:52:46,270 | INFO | app.api.routes.evaluation | Updating RAG documents: project_id=10
+2026-08-22 21:52:46,766 | INFO | app.api.routes.evaluation | RAG documents updated: project_id=10
+2026-08-22 21:52:46,768 | ERROR | app.api.routes.evaluation | Evaluation failed: project_id=10 user_id=1
+Traceback (most recent call last):
+  File "/home/abhishek/niit/course 4/ai-startup-co-founder/backend/app/api/routes/evaluation.py", line 412, in evaluate_project
+    save_agent_result(
+    ~~~~~~~~~~~~~~~~~^
+        project_id,
+        ^^^^^^^^^^^
+    ...<2 lines>...
+        chief_of_staff.model_dump(),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+TypeError: save_agent_result() takes 2 positional arguments but 4 were given
+2026-08-22 21:54:07,340 | INFO | root | Logging initialized. Log file: /home/abhishek/niit/course 4/ai-startup-co-founder/backend/logs/app.log
+2026-08-22 21:54:23,936 | INFO | app.api.routes.evaluation | Starting evaluation: project_id=10 user_id=1
+2026-08-22 21:54:23,937 | INFO | app.api.routes.evaluation | Project loaded for evaluation: project_id=10 name=Research hub
+2026-08-22 21:54:23,938 | INFO | app.api.routes.evaluation | Starting LangGraph workflow: project_id=10
+2026-08-22 21:54:23,951 | INFO | app.graph.retry | [marketing_agent] Executing (attempt 1/4)
+2026-08-22 21:54:23,952 | INFO | app.graph.retry | [technical_agent] Executing (attempt 1/4)
+2026-08-22 21:54:23,953 | INFO | app.graph.retry | [risk_assessment] Executing (attempt 1/3)
+2026-08-22 21:54:23,953 | INFO | app.graph.nodes | [marketing_agent] Starting marketing analysis
+2026-08-22 21:54:23,953 | INFO | app.graph.nodes | [technical_agent] Starting technical analysis
+2026-08-22 21:54:23,953 | INFO | app.graph.nodes | [risk_assessment] Starting risk assessment
+2026-08-22 21:54:27,294 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 21:54:27,310 | INFO | app.graph.nodes | [risk_assessment] Risk assessment completed: refinement_required=False refinement_count=2
+2026-08-22 21:54:27,310 | INFO | app.graph.retry | [risk_assessment] ✓ Execution succeeded on attempt 1
+2026-08-22 21:54:27,314 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 21:54:27,316 | INFO | app.graph.nodes | [marketing_agent] Marketing analysis completed
+2026-08-22 21:54:27,316 | INFO | app.graph.retry | [marketing_agent] ✓ Execution succeeded on attempt 1
+2026-08-22 21:54:27,683 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 21:54:27,685 | INFO | app.graph.nodes | [technical_agent] Technical analysis completed
+2026-08-22 21:54:27,686 | INFO | app.graph.retry | [technical_agent] ✓ Execution succeeded on attempt 1
+2026-08-22 21:54:27,689 | INFO | app.graph.retry | [chief_of_staff] Executing (attempt 1/3)
+2026-08-22 21:54:27,689 | INFO | app.graph.nodes | [chief_of_staff] Starting synthesis
+2026-08-22 21:54:32,545 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 21:54:32,547 | INFO | app.graph.nodes | [chief_of_staff] Synthesis completed
+2026-08-22 21:54:32,548 | INFO | app.graph.retry | [chief_of_staff] ✓ Execution succeeded on attempt 1
+2026-08-22 21:54:32,551 | INFO | app.graph.retry | [reflection] Executing (attempt 1/3)
+2026-08-22 21:54:32,551 | INFO | app.graph.nodes | [reflection] Starting self-reflection
+2026-08-22 21:54:33,474 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 21:54:33,476 | INFO | app.graph.nodes | [reflection] Reflection completed: score=0.86 count=1
+2026-08-22 21:54:33,476 | INFO | app.graph.retry | [reflection] ✓ Execution succeeded on attempt 1
+2026-08-22 21:54:33,482 | INFO | app.graph.retry | [final_report] Executing (attempt 1/2)
+2026-08-22 21:54:33,482 | INFO | app.graph.nodes | [final_report] Generating final report
+2026-08-22 21:54:33,483 | INFO | app.graph.nodes | [final_report] Final report generated
+2026-08-22 21:54:33,483 | INFO | app.graph.retry | [final_report] ✓ Execution succeeded on attempt 1
+2026-08-22 21:54:33,499 | INFO | app.api.routes.evaluation | LangGraph workflow completed: project_id=10
+2026-08-22 21:54:33,499 | INFO | app.api.routes.evaluation | Agent outputs extracted: project_id=10
+2026-08-22 21:54:33,499 | INFO | app.api.routes.evaluation | Evaluation quality score: project_id=10 score=1.0
+2026-08-22 21:54:33,499 | INFO | app.api.routes.evaluation | Technical output generated: project_id=10 result=True
+2026-08-22 21:54:33,500 | INFO | app.api.routes.evaluation | Marketing output generated: project_id=10 result=True
+2026-08-22 21:54:33,500 | INFO | app.api.routes.evaluation | Chief of Staff output generated: project_id=10 result=True
+2026-08-22 21:54:33,500 | INFO | app.api.routes.evaluation | Final report generated: project_id=10 result=True
+2026-08-22 21:54:33,500 | INFO | app.api.routes.evaluation | Updating RAG documents: project_id=10
+2026-08-22 21:54:34,002 | INFO | app.api.routes.evaluation | RAG documents updated: project_id=10
+2026-08-22 21:54:34,007 | INFO | app.api.routes.evaluation | Technical agent result saved: project_id=10
+2026-08-22 21:54:34,013 | INFO | app.api.routes.evaluation | Marketing agent result saved: project_id=10
+2026-08-22 21:54:34,020 | INFO | app.api.routes.evaluation | Chief of Staff result saved: project_id=10
+2026-08-22 21:54:34,026 | INFO | app.api.routes.evaluation | Final report saved: project_id=10
+2026-08-22 21:54:34,026 | INFO | app.api.routes.evaluation | Evaluation completed successfully: project_id=10 score=1.0
+2026-08-22 21:54:34,037 | INFO | app.api.routes.projects | Fetching project: project_id=10 user_id=1
+2026-08-22 21:54:34,038 | INFO | app.api.routes.projects | Project loaded successfully: project_id=10 agents=3 final_report=True
+2026-08-22 21:54:51,003 | INFO | app.api.routes.chatbot | Chat started: project_id=10
+2026-08-22 21:54:51,249 | INFO | app.api.routes.chatbot | Chat context retrieved: project_id=10
+2026-08-22 21:54:51,256 | INFO | app.api.routes.chatbot | User chat message saved: project_id=10
+2026-08-22 21:55:11,409 | INFO | app.api.routes.chatbot | Chat response generated: project_id=10
+2026-08-22 21:55:11,416 | INFO | app.api.routes.chatbot | Assistant response saved: project_id=10
+2026-08-22 22:03:38,847 | INFO | root | Logging initialized. Log file: /home/abhishek/niit/course 4/ai-startup-co-founder/backend/logs/app.log
+2026-08-22 22:12:57,101 | INFO | root | Logging initialized. Log file: /home/abhishek/niit/course 4/ai-startup-co-founder/backend/logs/app.log
+2026-08-22 22:12:57,141 | INFO | app.api.routes.chatbot | Fetching chat history: project_id=10
+2026-08-22 22:12:57,143 | INFO | app.api.routes.chatbot | Chat history loaded: project_id=10 messages=4
+2026-08-22 22:12:57,148 | INFO | app.api.routes.chatbot | Fetching chat history: project_id=10
+2026-08-22 22:12:57,148 | INFO | app.api.routes.projects | Fetching project: project_id=10 user_id=1
+2026-08-22 22:12:57,149 | INFO | app.api.routes.chatbot | Chat history loaded: project_id=10 messages=4
+2026-08-22 22:12:57,151 | INFO | app.api.routes.projects | Project loaded successfully: project_id=10 agents=3 final_report=True
+2026-08-22 22:12:57,157 | INFO | app.api.routes.projects | Fetching project: project_id=10 user_id=1
+2026-08-22 22:12:57,159 | INFO | app.api.routes.projects | Project loaded successfully: project_id=10 agents=3 final_report=True
+2026-08-22 22:13:04,987 | INFO | app.api.routes.chatbot | Chat started: project_id=10
+2026-08-22 22:13:05,383 | INFO | app.api.routes.chatbot | Chat context retrieved: project_id=10
+2026-08-22 22:13:05,389 | INFO | app.api.routes.chatbot | User chat message saved: project_id=10
+2026-08-22 22:13:19,427 | INFO | app.api.routes.chatbot | Chat response generated: project_id=10
+2026-08-22 22:13:19,436 | INFO | app.api.routes.chatbot | Assistant response saved: project_id=10
+2026-08-22 22:13:27,585 | INFO | app.api.routes.evaluation | Starting evaluation: project_id=10 user_id=1
+2026-08-22 22:13:27,586 | INFO | app.api.routes.evaluation | Project loaded for evaluation: project_id=10 name=Research hub
+2026-08-22 22:13:27,587 | INFO | app.api.routes.evaluation | Starting LangGraph workflow: project_id=10
+2026-08-22 22:13:27,598 | INFO | app.graph.retry | [marketing_agent] Executing (attempt 1/4)
+2026-08-22 22:13:27,600 | INFO | app.graph.retry | [risk_assessment] Executing (attempt 1/3)
+2026-08-22 22:13:27,601 | INFO | app.graph.nodes | [marketing_agent] Starting marketing analysis
+2026-08-22 22:13:27,603 | INFO | app.graph.retry | [technical_agent] Executing (attempt 1/4)
+2026-08-22 22:13:27,603 | INFO | app.graph.nodes | [risk_assessment] Starting risk assessment
+2026-08-22 22:13:27,604 | INFO | app.graph.nodes | [technical_agent] Starting technical analysis
+2026-08-22 22:13:30,702 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 22:13:30,716 | INFO | app.graph.nodes | [technical_agent] Technical analysis completed
+2026-08-22 22:13:30,717 | INFO | app.graph.retry | [technical_agent] ✓ Execution succeeded on attempt 1
+2026-08-22 22:13:30,815 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 22:13:30,818 | INFO | app.graph.nodes | [marketing_agent] Marketing analysis completed
+2026-08-22 22:13:30,818 | INFO | app.graph.retry | [marketing_agent] ✓ Execution succeeded on attempt 1
+2026-08-22 22:13:30,872 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 22:13:30,875 | INFO | app.graph.nodes | [risk_assessment] Risk assessment completed: refinement_required=False refinement_count=2
+2026-08-22 22:13:30,875 | INFO | app.graph.retry | [risk_assessment] ✓ Execution succeeded on attempt 1
+2026-08-22 22:13:30,879 | INFO | app.graph.retry | [chief_of_staff] Executing (attempt 1/3)
+2026-08-22 22:13:30,879 | INFO | app.graph.nodes | [chief_of_staff] Starting synthesis
+2026-08-22 22:13:37,962 | ERROR | opentelemetry.exporter.otlp.proto.http.trace_exporter | Failed to export span batch code: None, reason: HTTPSConnectionPool(host='cloud.langfuse.com', port=443): Read timed out. (read timeout=4.999990463256836)
+2026-08-22 22:13:42,407 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 22:13:42,409 | INFO | app.graph.nodes | [chief_of_staff] Synthesis completed
+2026-08-22 22:13:42,409 | INFO | app.graph.retry | [chief_of_staff] ✓ Execution succeeded on attempt 1
+2026-08-22 22:13:42,413 | INFO | app.graph.retry | [reflection] Executing (attempt 1/3)
+2026-08-22 22:13:42,413 | INFO | app.graph.nodes | [reflection] Starting self-reflection
+2026-08-22 22:13:43,556 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 22:13:43,559 | INFO | app.graph.nodes | [reflection] Reflection completed: score=0.86 count=1
+2026-08-22 22:13:43,559 | INFO | app.graph.retry | [reflection] ✓ Execution succeeded on attempt 1
+2026-08-22 22:13:43,567 | INFO | app.graph.retry | [final_report] Executing (attempt 1/2)
+2026-08-22 22:13:43,568 | INFO | app.graph.nodes | [final_report] Generating final report
+2026-08-22 22:13:43,568 | INFO | app.graph.nodes | [final_report] Final report generated
+2026-08-22 22:13:43,568 | INFO | app.graph.retry | [final_report] ✓ Execution succeeded on attempt 1
+2026-08-22 22:13:43,581 | INFO | app.api.routes.evaluation | LangGraph workflow completed: project_id=10
+2026-08-22 22:13:43,581 | INFO | app.api.routes.evaluation | Agent outputs extracted: project_id=10
+2026-08-22 22:13:43,581 | INFO | app.api.routes.evaluation | Evaluation quality score: project_id=10 score=1.0
+2026-08-22 22:13:43,582 | INFO | app.api.routes.evaluation | Technical output generated: project_id=10 result=True
+2026-08-22 22:13:43,582 | INFO | app.api.routes.evaluation | Marketing output generated: project_id=10 result=True
+2026-08-22 22:13:43,582 | INFO | app.api.routes.evaluation | Chief of Staff output generated: project_id=10 result=True
+2026-08-22 22:13:43,583 | INFO | app.api.routes.evaluation | Final report generated: project_id=10 result=True
+2026-08-22 22:13:43,583 | INFO | app.api.routes.evaluation | Updating RAG documents: project_id=10
+2026-08-22 22:13:44,029 | INFO | app.api.routes.evaluation | RAG documents updated: project_id=10
+2026-08-22 22:13:44,035 | INFO | app.api.routes.evaluation | Technical agent result saved: project_id=10
+2026-08-22 22:13:44,041 | INFO | app.api.routes.evaluation | Marketing agent result saved: project_id=10
+2026-08-22 22:13:44,047 | INFO | app.api.routes.evaluation | Chief of Staff result saved: project_id=10
+2026-08-22 22:13:44,054 | INFO | app.api.routes.evaluation | Final report saved: project_id=10
+2026-08-22 22:13:44,054 | INFO | app.api.routes.evaluation | Evaluation completed successfully: project_id=10 score=1.0
+2026-08-22 22:13:44,064 | INFO | app.api.routes.projects | Fetching project: project_id=10 user_id=1
+2026-08-22 22:13:44,066 | INFO | app.api.routes.projects | Project loaded successfully: project_id=10 agents=6 final_report=True
+2026-08-22 22:21:47,780 | INFO | root | Logging initialized. Log file: /home/abhishek/niit/course 4/ai-startup-co-founder/backend/logs/app.log
+2026-08-22 22:33:10,302 | INFO | app.api.routes.projects | Fetching projects for user_id=1
+2026-08-22 22:33:10,303 | INFO | app.api.routes.projects | Projects fetched: user_id=1 count=8
+2026-08-22 22:33:10,308 | INFO | app.api.routes.projects | Fetching projects for user_id=1
+2026-08-22 22:33:10,308 | INFO | app.api.routes.projects | Projects fetched: user_id=1 count=8
+2026-08-22 22:33:11,698 | INFO | app.api.routes.projects | Fetching projects for user_id=1
+2026-08-22 22:33:11,699 | INFO | app.api.routes.projects | Projects fetched: user_id=1 count=8
+2026-08-22 22:33:11,707 | INFO | app.api.routes.projects | Fetching projects for user_id=1
+2026-08-22 22:33:11,708 | INFO | app.api.routes.projects | Projects fetched: user_id=1 count=8
+2026-08-22 22:33:13,635 | INFO | app.api.routes.chatbot | Fetching chat history: project_id=10
+2026-08-22 22:33:13,636 | INFO | app.api.routes.projects | Fetching project: project_id=10 user_id=1
+2026-08-22 22:33:13,636 | INFO | app.api.routes.chatbot | Chat history loaded: project_id=10 messages=6
+2026-08-22 22:33:13,639 | INFO | app.api.routes.projects | Project loaded successfully: project_id=10 agents=6 final_report=True
+2026-08-22 22:33:13,640 | INFO | app.api.routes.chatbot | Fetching chat history: project_id=10
+2026-08-22 22:33:13,642 | INFO | app.api.routes.chatbot | Chat history loaded: project_id=10 messages=6
+2026-08-22 22:33:13,647 | INFO | app.api.routes.projects | Fetching project: project_id=10 user_id=1
+2026-08-22 22:33:13,649 | INFO | app.api.routes.projects | Project loaded successfully: project_id=10 agents=6 final_report=True
+2026-08-22 22:34:17,524 | INFO | app.api.routes.evaluation | Starting evaluation: project_id=10 user_id=1
+2026-08-22 22:34:17,525 | INFO | app.api.routes.evaluation | Project loaded for evaluation: project_id=10 name=Research hub
+2026-08-22 22:34:17,526 | INFO | app.api.routes.evaluation | Starting LangGraph workflow: project_id=10
+2026-08-22 22:34:17,540 | INFO | app.graph.retry | [marketing_agent] Executing (attempt 1/4)
+2026-08-22 22:34:17,541 | INFO | app.graph.retry | [technical_agent] Executing (attempt 1/4)
+2026-08-22 22:34:17,541 | INFO | app.graph.retry | [risk_assessment] Executing (attempt 1/3)
+2026-08-22 22:34:17,541 | INFO | app.graph.nodes | [marketing_agent] Starting marketing analysis
+2026-08-22 22:34:17,542 | INFO | app.graph.nodes | [technical_agent] Starting technical analysis
+2026-08-22 22:34:17,542 | INFO | app.graph.nodes | [risk_assessment] Starting risk assessment
+2026-08-22 22:34:20,311 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 22:34:20,326 | INFO | app.graph.nodes | [risk_assessment] Risk assessment completed: refinement_required=False refinement_count=2
+2026-08-22 22:34:20,326 | INFO | app.graph.retry | [risk_assessment] ✓ Execution succeeded on attempt 1
+2026-08-22 22:34:21,198 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 22:34:21,200 | INFO | app.graph.nodes | [technical_agent] Technical analysis completed
+2026-08-22 22:34:21,201 | INFO | app.graph.retry | [technical_agent] ✓ Execution succeeded on attempt 1
+2026-08-22 22:34:21,471 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 22:34:21,473 | INFO | app.graph.nodes | [marketing_agent] Marketing analysis completed
+2026-08-22 22:34:21,473 | INFO | app.graph.retry | [marketing_agent] ✓ Execution succeeded on attempt 1
+2026-08-22 22:34:21,477 | INFO | app.graph.retry | [chief_of_staff] Executing (attempt 1/3)
+2026-08-22 22:34:21,478 | INFO | app.graph.nodes | [chief_of_staff] Starting synthesis
+2026-08-22 22:34:27,308 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 22:34:27,311 | INFO | app.graph.nodes | [chief_of_staff] Synthesis completed
+2026-08-22 22:34:27,311 | INFO | app.graph.retry | [chief_of_staff] ✓ Execution succeeded on attempt 1
+2026-08-22 22:34:27,314 | INFO | app.graph.retry | [reflection] Executing (attempt 1/3)
+2026-08-22 22:34:27,315 | INFO | app.graph.nodes | [reflection] Starting self-reflection
+2026-08-22 22:34:28,264 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 22:34:28,266 | INFO | app.graph.nodes | [reflection] Reflection completed: score=0.78 count=1
+2026-08-22 22:34:28,266 | INFO | app.graph.retry | [reflection] ✓ Execution succeeded on attempt 1
+2026-08-22 22:34:28,273 | INFO | app.graph.retry | [chief_of_staff] Executing (attempt 1/3)
+2026-08-22 22:34:28,273 | INFO | app.graph.nodes | [chief_of_staff] Starting synthesis
+2026-08-22 22:34:28,317 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-08-22 22:34:28,318 | INFO | openai._base_client | Retrying request to /chat/completions in 6.000000 seconds
+2026-08-22 22:34:37,181 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 22:34:37,183 | INFO | app.graph.nodes | [chief_of_staff] Synthesis completed
+2026-08-22 22:34:37,183 | INFO | app.graph.retry | [chief_of_staff] ✓ Execution succeeded on attempt 1
+2026-08-22 22:34:37,187 | INFO | app.graph.retry | [reflection] Executing (attempt 1/3)
+2026-08-22 22:34:37,187 | INFO | app.graph.nodes | [reflection] Starting self-reflection
+2026-08-22 22:34:37,232 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-08-22 22:34:37,232 | INFO | openai._base_client | Retrying request to /chat/completions in 13.000000 seconds
+2026-08-22 22:34:50,352 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-08-22 22:34:50,353 | INFO | openai._base_client | Retrying request to /chat/completions in 1.000000 seconds
+2026-08-22 22:34:53,409 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-08-22 22:34:53,411 | INFO | app.graph.nodes | [reflection] Reflection completed: score=0.85 count=1
+2026-08-22 22:34:53,412 | INFO | app.graph.retry | [reflection] ✓ Execution succeeded on attempt 1
+2026-08-22 22:34:53,418 | INFO | app.graph.retry | [final_report] Executing (attempt 1/2)
+2026-08-22 22:34:53,418 | INFO | app.graph.nodes | [final_report] Generating final report
+2026-08-22 22:34:53,418 | INFO | app.graph.nodes | [final_report] Final report generated
+2026-08-22 22:34:53,418 | INFO | app.graph.retry | [final_report] ✓ Execution succeeded on attempt 1
+2026-08-22 22:34:53,435 | INFO | app.api.routes.evaluation | LangGraph workflow completed: project_id=10
+2026-08-22 22:34:53,435 | INFO | app.api.routes.evaluation | Agent outputs extracted: project_id=10
+2026-08-22 22:34:53,435 | INFO | app.api.routes.evaluation | Evaluation quality score: project_id=10 score=1.0
+2026-08-22 22:34:53,435 | INFO | app.api.routes.evaluation | Technical output generated: project_id=10 result=True
+2026-08-22 22:34:53,436 | INFO | app.api.routes.evaluation | Marketing output generated: project_id=10 result=True
+2026-08-22 22:34:53,436 | INFO | app.api.routes.evaluation | Chief of Staff output generated: project_id=10 result=True
+2026-08-22 22:34:53,436 | INFO | app.api.routes.evaluation | Final report generated: project_id=10 result=True
+2026-08-22 22:34:53,436 | INFO | app.api.routes.evaluation | Updating RAG documents: project_id=10
+2026-08-22 22:34:53,902 | ERROR | app.api.routes.evaluation | Evaluation failed: project_id=10 user_id=1
+Traceback (most recent call last):
+  File "/home/abhishek/niit/course 4/ai-startup-co-founder/backend/app/api/routes/evaluation.py", line 383, in evaluate_project
+    add_project_documents(
+    ~~~~~~~~~~~~~~~~~~~~~^
+    
+    
+    ...<16 lines>...
+        final_report=final_report.summary,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/abhishek/niit/course 4/ai-startup-co-founder/backend/app/rag/embeddings.py", line 100, in add_project_documents
+    collection.upsert(
+    ~~~~~~~~~~~~~~~~~^
+    
+    
+    ...<2 lines>...
+        metadatas=metadatas,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/abhishek/niit/course 4/ai-startup-co-founder/backend/.venv/lib/python3.13/site-packages/chromadb/api/models/Collection.py", line 530, in upsert
+    self._client._upsert(
+    ~~~~~~~~~~~~~~~~~~~~^
+        collection_id=self.id,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+        database=self.database,
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/abhishek/niit/course 4/ai-startup-co-founder/backend/.venv/lib/python3.13/site-packages/chromadb/api/rust.py", line 541, in _upsert
+    return self.bindings.upsert(
+           ~~~~~~~~~~~~~~~~~~~~^
+        str(collection_id),
+        ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+        database,
+        ^^^^^^^^^
+    )
+    ^
+chromadb.errors.InternalError: Query error: Database error: error returned from database: (code: 1032) attempt to write a readonly database
+2026-08-22 22:47:17,912 | INFO | root | Logging initialized. Log file: /home/abhishek/niit/course 4/ai-startup-co-founder/backend/logs/app.log
